@@ -1,0 +1,151 @@
+[IClientUser]
+interface_id = 1
+vtable_rva = "0x151C4E8"
+
+[IClientUser.GetSteamID]
+method_index = 10
+funcHash = "0xD6FC3200"
+wrapper_rva = "0x876620"
+fencepost = "0xD7058CA5"
+argc = 0
+
+[IClientUser.GetAppOwnershipTicketExtendedData]
+method_index = 106
+funcHash = "0xC7E71244"
+wrapper_rva = "0x83EDC0"
+fencepost = "0xC844D740"
+argc = 2
+
+[IClientUser.RequestEncryptedAppTicket]
+method_index = 121
+funcHash = "0x25D6BB1C"
+wrapper_rva = "0x9429D0"
+fencepost = "0x2646F563"
+argc = 2
+
+[IClientUser.GetEncryptedAppTicket]
+method_index = 122
+funcHash = "0xE0468CB5"
+wrapper_rva = "0x851950"
+fencepost = "0xE0B84102"
+argc = 1
+
+[IClientUtils]
+interface_id = 4
+vtable_rva = "0x1521FA0"
+
+[IClientUtils.GetAppID]
+method_index = 19
+funcHash = "0x09607EC0"
+wrapper_rva = "0x83DB20"
+fencepost = "0x0AFF7152"
+argc = 0
+
+[IClientUtils.GetAPICallResult]
+method_index = 24
+funcHash = "0x2D3D397B"
+wrapper_rva = "0x839860"
+fencepost = "0x2EE05B1E"
+argc = 3
+
+[IClientUserStats]
+interface_id = 11
+vtable_rva = "0x1526000"
+
+[IClientUserStats.GetNumAchievements]
+method_index = 3
+funcHash = "0xBA52364A"
+wrapper_rva = "0x867420"
+fencepost = "0xBD1A3A0C"
+argc = 1
+
+[IClientUserStats.GetAchievementName]
+method_index = 4
+funcHash = "0x1447DBA8"
+wrapper_rva = "0x83A750"
+fencepost = "0x17101E6B"
+argc = 2
+
+[IClientUserStats.RequestCurrentStats]
+method_index = 5
+funcHash = "0x2770122A"
+wrapper_rva = "0x942210"
+fencepost = "0x2A38D2EF"
+argc = 2
+
+[IClientUserStats.GetAchievement]
+method_index = 12
+funcHash = "0x26BA179F"
+wrapper_rva = "0x839F40"
+fencepost = "0x298B7587"
+argc = 2
+
+[IClientUserStats.SetAchievement]
+method_index = 13
+funcHash = "0x9BE6CF44"
+wrapper_rva = "0x94DC70"
+fencepost = "0x9EB96831"
+argc = 2
+
+[IClientUserStats.ClearAchievement]
+method_index = 14
+funcHash = "0x8C49199D"
+wrapper_rva = "0x824C00"
+fencepost = "0x8F1C308C"
+argc = 2
+
+[IClientUserStats.StoreStats]
+method_index = 16
+funcHash = "0x383F3621"
+wrapper_rva = "0x96FF50"
+fencepost = "0x3B0D9FFD"
+argc = 1
+
+[IClientUserStats.BGetAchievementIconURL]
+method_index = 18
+funcHash = "0x89459A18"
+wrapper_rva = "0x80EED0"
+fencepost = "0x8C214E2A"
+argc = 4
+
+[IClientUserStats.GetAchievementDisplayAttribute]
+method_index = 20
+funcHash = "0xB46E22BB"
+wrapper_rva = "0x83A400"
+fencepost = "0xB74D48DB"
+argc = 3
+
+[IClientUserStats.IndicateAchievementProgress]
+method_index = 21
+funcHash = "0xF20AE841"
+wrapper_rva = "0x927620"
+fencepost = "0xF4EA8C63"
+argc = 4
+
+[IClientUserStats.ResetAllStats]
+method_index = 28
+funcHash = "0x55D31B11"
+wrapper_rva = "0x946650"
+fencepost = "0x58BB5C56"
+argc = 2
+
+[IClientUserStats.GetNumAchievedAchievements]
+method_index = 41
+funcHash = "0xDFC6FD40"
+wrapper_rva = "0x867280"
+fencepost = "0xE2B898AB"
+argc = 1
+
+[IClientUserStats.GetMostAchievedAchievementInfo]
+method_index = 45
+funcHash = "0xB9E14CAE"
+wrapper_rva = "0x865830"
+fencepost = "0xBCD61B26"
+argc = 2
+
+[IClientUserStats.GetNextMostAchievedAchievementInfo]
+method_index = 46
+funcHash = "0x080AFF9E"
+wrapper_rva = "0x866B40"
+fencepost = "0x0B030123"
+argc = 3
